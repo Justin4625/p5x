@@ -1,6 +1,6 @@
 {
  "source": "lufel.net",
- "scraped": "2026-11-28T13:14:26.539Z",
+ "scraped": "2026-12-04T05:21:34.555Z",
  "upcoming": [
   {
    "id": "모토하·청광",
@@ -1740,42 +1740,6 @@
   }
  ],
  "banners": [
-  {
-   "kind": "unit",
-   "unit": "미나미·여름",
-   "name": "Beachflower Minami",
-   "title": "Blossoms in the Sea Breeze",
-   "start": "2026-11-19 11:30:00",
-   "end": "2026-12-03 10:59:59",
-   "rerun": true
-  },
-  {
-   "kind": "unit",
-   "unit": "미유·여름",
-   "name": "Wavecatcher Miyu",
-   "title": "Iridescent Ocean Jewel",
-   "start": "2026-11-19 11:30:00",
-   "end": "2026-12-03 10:59:59",
-   "rerun": true
-  },
-  {
-   "kind": "weapon",
-   "unit": "미나미·여름",
-   "name": "Everlasting Garden",
-   "title": "Silent Pistol",
-   "start": "2026-11-19 11:30:00",
-   "end": "2026-12-03 10:59:59",
-   "rerun": true
-  },
-  {
-   "kind": "weapon",
-   "unit": "미유·여름",
-   "name": "Mermaid Dreamer",
-   "title": "Silent Pistol",
-   "start": "2026-11-19 11:30:00",
-   "end": "2026-12-03 10:59:59",
-   "rerun": true
-  },
   {
    "kind": "unit",
    "unit": "쇼키·암야",
