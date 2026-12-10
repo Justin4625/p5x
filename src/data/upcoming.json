@@ -1,416 +1,7 @@
 {
  "source": "lufel.net",
- "scraped": "2026-12-04T05:21:34.555Z",
+ "scraped": "2026-12-10T19:53:01.808Z",
  "upcoming": [
-  {
-   "id": "모토하·청광",
-   "name": "Radiance Motoha",
-   "codename": "CLOSER·Radiance",
-   "persona": "Awilda",
-   "rarity": 5,
-   "limited": true,
-   "elements": [
-    "Electric"
-   ],
-   "role": "Assassin",
-   "color": "#f6e27a",
-   "navigator": false,
-   "order": 44,
-   "speed": 96,
-   "roleDesc": "",
-   "tags": "",
-   "tagsKr": "HIGHLIGHT, 실드, 관통",
-   "review": "Released for the P5X 2nd anniversary, this awakened version of Motoha is an extremely strong unit. **Although she is an Elec single-target dealer, she has a unique structure that targets 2 enemies at once.**\n\nShe is a HIGHLIGHT-centered dealer, but unlike most characters, she does not consume HIGHLIGHT gauge and does not have a separate cooldown. (Her HIGHLIGHT even has its own actual skill name.)\n\nTo trigger HIGHLIGHT, she needs a combined total of 3 stacks of [Light]/[Shadow], and she can hold up to 6 stacks, allowing two consecutive activations.\n\nOnly [Light] directly affects her damage, so building as many [Light] stacks as possible is the main goal. These stacks are gained at turn start and when using Skill 1.\n\nAt Awareness 1 or higher, Skill 3 also grants 1 stack, so her cycle changes.\n\n**Skill 2 only triggers the damage portion of Skill 1 and does not apply the debuff from Skill 1, so it is generally not used unless you specifically need the Taunt.**\n\n<br>\n\nBecause HIGHLIGHT contributes such a large share of her total damage, Ayaka is effectively treated as a mandatory teammate.\n\nThe simultaneously released 4★ thief Aran also applies debuffs while naturally targeting 2 enemies, which is why he is rated highly as a teammate despite being a 4★ unit.\n\nSince Manaka's turn revert does not restore these stacks, testing shifted toward using her with Fuuka. Although Motoha seems designed around a 2-turn base cycle, considering that Fuuka A0 can only swap twice, the more recommended pattern is to save HIGHLIGHT for turns 3 and 6.",
-   "skills": {
-    "skill1": {
-     "name": "Thunder Thrust",
-     "desc": "Deal Elec damage to all foes equal to 282.8%/311.8%/300.2%/329.2% of Attack, distribute this damage between all foes. Inflict targets with Shock and [Flashover] for 2 turns. Motoha gains [Light].\n[Flashover]: Increase damage taken by 39.0%/43.0%/41.4%/45.4%.",
-     "type": "AoE",
-     "sp": 20
-    },
-    "skill2": {
-     "name": "Unsetting Sun",
-     "desc": "Grant a 1561/1721/1657/1817 Shield and 1 Down Points to all allies. Inflict all foes with Taunt, decrease Motoha's damage taken by 39.0%/43.0%/41.4%/45.4%. Lasts until the start of Motoha's next turn.\nAt the start of next turn, automatically activate [Thunder Thrust]'s damage, each time Motoha takes skill damage during this effect, increase that [Thunder Thrust]'s Skill Damage by 5%.\nMotoha gains [Shadow].",
-     "type": "Buff",
-     "sp": 22
-    },
-    "skill3": {
-     "name": "Skyfall Bolt",
-     "desc": "Immediately enter [Resolute Maiden] state. Lasts for 2 turns. \nDeal Elec damage to 2 targets equal to 162.9%/179.6%/172.9%/189.6% of Attack (can select the same target), if skill targets have [Flashover], increase Skill Damage to 120% of its normal damage.\n[Resolute Maiden]: When activating a HIGHLIGHT, increase skill multiplier by 55.8%.",
-     "type": "Single target",
-     "sp": 24
-    },
-    "skill_highlight": {
-     "name": "Twilight Radiance",
-     "desc": "Use condition: When Motoha has at least 3 [Light]/[Shadow] stacks. \nSelect 2 foes (can select the same target) and use [Spear of Light] and [Spear of Shadow] on them. \n[Spear of Light]: Deal Elec damage equal to 223.3%/246.2%/237.0%/259.9% of Attack.\n[Spear of Shadow]: Deal fixed damage equal of 100% of [Spear of Light]'s damage. Ignore all affinites and decrease Down Points by 1.\nIf [Spear of Light] and [Spear of Shadow] hit 2 foes, increase Skill Damage to 115% of its normal damage. If they hit the same foe, increase this skill's critical damage by 30%.\nSpend 3 [Light]/[Shadow] stacks (Light will be spent first), for each [Light] stack spent, increase [Spear of Light]'s Attack by 29.3%/32.3%/31.1%/34.1%. For each [Shadow] stack spent, grant a 488/538/518/568 Shield Shield to all allies. Lasts for 2 turns.",
-     "type": "Single target",
-     "sp": null
-    }
-   },
-   "rotations": [
-    {
-     "label": "A 0(3T)",
-     "steps": [
-      [
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "HL",
-       "1"
-      ],
-      [
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "HL×2",
-       "3"
-      ]
-     ]
-    },
-    {
-     "label": "A 0",
-     "steps": [
-      [
-       "1"
-      ],
-      [
-       "HL",
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "HL×2",
-       "3"
-      ]
-     ]
-    },
-    {
-     "label": "A 1(3T)",
-     "steps": [
-      [
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "HL×2",
-       "3"
-      ],
-      [
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "HL×2",
-       "3"
-      ]
-     ]
-    },
-    {
-     "label": "A 1",
-     "steps": [
-      [
-       "1"
-      ],
-      [
-       "HL",
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "HL",
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "HL×2",
-       "3"
-      ]
-     ]
-    },
-    {
-     "label": "A 6",
-     "steps": [
-      [
-       "1"
-      ],
-      [
-       "HL",
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "HL",
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "HL×5",
-       "3"
-      ]
-     ]
-    }
-   ],
-   "rotationNotes": [],
-   "parties": [
-    {
-     "members": [
-      "모토하·청광",
-      "아야카",
-      "J&C",
-      "후카",
-      "코로마루"
-     ],
-     "comment": ""
-    },
-    {
-     "members": [
-      "모토하·청광",
-      "아야카",
-      "아란",
-      "후카",
-      "코로마루"
-     ],
-     "comment": ""
-    },
-    {
-     "members": [
-      "모토하·청광",
-      "아야카",
-      "카타야마",
-      "후카",
-      "코로마루"
-     ],
-     "comment": ""
-    },
-    {
-     "members": [
-      "모토하·청광",
-      "아야카",
-      "미나미·여름",
-      "후카",
-      "코로마루"
-     ],
-     "comment": ""
-    },
-    {
-     "members": [
-      "모토하·청광",
-      "J&C",
-      "렌·댄싱 스타",
-      "후카",
-      "아야카"
-     ],
-     "comment": ""
-    }
-   ],
-   "friends": [
-    {
-     "id": "아야카",
-     "comment": "Radiance Motoha's damage is heavily centered around HIGHLIGHT, making Ayaka a core party member. Using Skill 3 does not remove her stacks even when HIGHLIGHT is used, and she also has a passive that greatly amplifies Motoha's damage."
-    },
-    {
-     "id": "아란",
-     "comment": "She can conduct and amplify damage between two enemies, so despite being a 4-star unit, she shows extremely high efficiency with Motoha."
-    },
-    {
-     "id": "J&C",
-     "comment": "[Strategist] J&C greatly increases overall damage through skill amplification."
-    },
-    {
-     "id": "미나미·여름",
-     "comment": "Increases Motoha's overall damage through a HIGHLIGHT damage amplification potion."
-    },
-    {
-     "id": "카타야마",
-     "comment": "Can raise Radiance Motoha's overall damage through AoE DEF reduction and Down-related support."
-    },
-    {
-     "id": "후카",
-     "comment": "Allows Koromaru to be brought in as the swap character."
-    },
-    {
-     "id": "코로마루",
-     "comment": "Through [Attribute Downgrade], he strengthens the enemy's Electric weakness and reduces Defense."
-    }
-   ],
-   "skillPriority": "4>3>1>2",
-   "weapons": [
-    {
-     "key": "weapon5-1",
-     "rarity": 5,
-     "name": "Expedition's Edge",
-     "effect": "Sunset Glow",
-     "desc": "Increase critical rate by 18.1%/18.1%/23.5%/23.5%/28.9%/28.9%/34.3%. \nWhen activating a HIGHLIGHT, increase critical damage by 32.8%/42.8%/42.8%/52.8%/52.8%/62.8%/62.8%. \nFor each [Light]/[Shadow] stack gained, increase HIGHLIGHT Damage Amplification by 2.0%/2.6%/2.6%/3.2%/3.2%/3.8%/3.8%. This effect is permanent and stacks up to 6 times."
-    },
-    {
-     "key": "weapon4-1",
-     "rarity": 4,
-     "name": "Ruler of Sun",
-     "effect": "Noon Brilliance",
-     "desc": "Increase Attack by 12.0%/12.0%/16.0%/16.0%/20.0%/20.0%/24.0%. When spending [Light], increase user's Attack by 7.3%/9.6%/9.6%/11.9%/11.9%/14.2%/14.2%. \nWhen spending [Shadow], increase user's Defense by 7.3%/9.6%/9.6%/11.9%/11.9%/14.2%/14.2%. These effects are permanent and each stacks up to 3 times."
-    }
-   ],
-   "tier": {
-    "label": "T0.5",
-    "rank": 1,
-    "awareness": null,
-    "list": "kr"
-   },
-   "tierKr": {
-    "label": "T0.5",
-    "rank": 1,
-    "awareness": null,
-    "list": "kr"
-   },
-   "eta": "2026-12-10",
-   "etaConfirmed": false,
-   "added": null,
-   "card": "cards/d31b05b683c3.webp"
-  },
-  {
-   "id": "아란",
-   "name": "Aran Hirano",
-   "codename": "ANRI",
-   "persona": "Gentileschi",
-   "rarity": 4,
-   "limited": false,
-   "elements": [
-    "Curse"
-   ],
-   "role": "Saboteur",
-   "color": "#994fd6",
-   "navigator": false,
-   "order": 43,
-   "speed": 105,
-   "roleDesc": "",
-   "tags": "",
-   "tagsKr": "대미지 전이, 반사, 방어력 감소",
-   "review": "A 4★ Curse debuffer who assigns [Sin] to 2 enemies and then spreads [Sinful Karma] and related debuffs through those marked targets.\n\nSkill 3 can be used once per turn without consuming a turn, making it very reliable to maintain a 2-target debuff setup throughout battle.\n\nSkill 1 stacks [Sinful Karma] on enemies marked with [Sin] and copies it to other enemies carrying [Sin], while Skill 2 functions as a unique defensive tool that turns the party's affinity into Repel.\n\nAs a result, she plays more like a hybrid support who simultaneously provides **Defense Down, increased HIGHLIGHT damage taken, Attack buffs, and reflect-based utility**.\n\nShe also pairs especially well with Radiance Motoha, who naturally targets 2 enemies and can make strong use of [Sin] propagation.",
-   "skills": {
-    "skill1": {
-     "name": "Forbidden Etching",
-     "desc": "Deal Curse damage to 1 foe equal to 153.7%/169.5%/160.0%/175.8% of Attack.\nIf the target has [Sin], inflict 2 [Bad Karma] stacks, then copy target's [Bad Karma] stacks to other foes with [Sin]. \nIf the target has [Bad Karma], increase this damage by 20%. \n[Bad Karma]: Decrease Defense by 3.9%/4.3%/4.1%/4.5% for 2 turns (based on Aran's ailment accuracy, up to 11.7%/12.9%/12.2%/13.4% bonus Defense Down at 161.0%/177.5%/167.6%/184.1% ailment accuracy). Stacks up to 4 times.",
-     "type": "Single target",
-     "sp": 22
-    },
-    "skill2": {
-     "name": "Mirror of Vengeance",
-     "desc": "Change all allies' affinities to Repel and increase Repel ratio from 20% to 100% for 2 turns (based on Aran's ailment accuracy, up to 97.6%/107.6%/101.6%/111.6% bonus Repel ratio at 161.0%/177.5%/167.6%/184.1% ailment accuracy). Lose this effect at the start of Aran's next turn or after repelling 1 skill damage. \nWhen repelling damage, if foes have [Sin], inflict 2 [Bad Karma] stacks. This Repel effect does not nullify certain debuff effects from certain damage.",
-     "type": "Buff",
-     "sp": 24
-    },
-    "skill3": {
-     "name": "Eye of Condemnation",
-     "desc": "Select 2 foes and inflict [Sin] on them (can select the same target). \nReactivate: Change [Sin]'s targets.\nAfter using this skill, Aran can use other skills.\nIncrease [Sin]'s Transfer Effect Amplification by 19.5%/21.5%/20.3%/22.3% (based on Aran's ailment accuracy, up to 78.1%/86.1%/81.3%/89.3% bonus Transfer Effect Amplification at 161.0%/177.5%/167.6%/184.1% ailment accuracy).",
-     "type": "Debuff",
-     "sp": 0
-    }
-   },
-   "rotations": [
-    {
-     "label": "A 0",
-     "steps": [
-      [
-       "3",
-       "1"
-      ],
-      [
-       "1"
-      ],
-      [
-       "1"
-      ],
-      [
-       "1"
-      ],
-      [
-       "1"
-      ],
-      [
-       "1"
-      ]
-     ]
-    }
-   ],
-   "rotationNotes": [],
-   "parties": [
-    {
-     "members": [
-      "아란",
-      "모토하·청광",
-      "아야카",
-      "후카",
-      "코로마루"
-     ],
-     "comment": ""
-    }
-   ],
-   "friends": [
-    {
-     "id": "모토하·청광",
-     "comment": "Aran can conduct and amplify damage between two enemies, so despite being a 4-star unit, she shows extremely high efficiency with Motoha."
-    }
-   ],
-   "skillPriority": "1>3>4>2",
-   "weapons": [
-    {
-     "key": "weapon5-1",
-     "rarity": 5,
-     "name": "Twin Reflections",
-     "effect": "Curse of Destruction",
-     "desc": "Increase ailment accuracy by 36.0%/36.0%/47.0%/47.0%/58.0%/58.0%/69.0%.\nIncrease [Sin]'s Transfer Effect Amplification by 52.0%/68.0%/68.0%/84.0%/84.0%/100.0%/100.0%.\nIncrease all allies' critical damage dealt to foes with [Sin] by 13.6%/17.7%/17.7%/21.8%/21.8%/25.9%/25.9%."
-    },
-    {
-     "key": "weapon4-1",
-     "rarity": 4,
-     "name": "Final Reckoning",
-     "effect": "Coming Omen",
-     "desc": "Increase Attack by 12.0%/12.0%/16.0%/16.0%/20.0%/20.0%/24.0%. When user directly inflicts [Bad Karma], increase user's Curse damage by 17.6%/23.2%/23.2%/28.8%/28.8%/34.4%/34.4% for 2 turns."
-    }
-   ],
-   "tier": {
-    "label": "T2",
-    "rank": 3,
-    "awareness": 6,
-    "list": "kr"
-   },
-   "tierKr": {
-    "label": "T2",
-    "rank": 3,
-    "awareness": 6,
-    "list": "kr"
-   },
-   "eta": "2026-12-10",
-   "etaConfirmed": false,
-   "added": null,
-   "card": "cards/f8f20f8c4ca9.webp"
-  },
   {
    "id": "나루미",
    "name": "Narumi Nashimoto",
@@ -1737,116 +1328,420 @@
    "etaConfirmed": false,
    "added": null,
    "card": "cards/20f626509145.webp"
+  },
+  {
+   "id": "아야카·여름",
+   "name": "Ayaka · Summer",
+   "codename": "CHORD·Summer",
+   "persona": "Calliope",
+   "rarity": 5,
+   "limited": true,
+   "elements": [
+    "Wind"
+   ],
+   "role": "Sweeper",
+   "color": "#c5ff6f",
+   "navigator": false,
+   "order": 51,
+   "speed": 96,
+   "roleDesc": "",
+   "tags": "",
+   "tagsKr": "추가 효과",
+   "review": "\nAn AoE Wind dealer released as Ayaka's summer alternate version.\n\nAll allies except Ayaka·Summer cannot use HIGHLIGHT directly, but **at the start of Ayaka·Summer's turn, she can trigger one ally's HIGHLIGHT at no resource cost**.\n\n**The core damage mechanic is the additional effect Summer Night Star Curtain.**\n\n**Using HIGHLIGHT stacks Starwish, and using Skill 3 spends all accumulated Starwish stacks to trigger Summer Night Star Curtain once per stack spent**.\n\nSkill 1 is a field-type skill that makes the additional effect Summer Night Star Curtain trigger at the end of every turn, so it is fixed as the turn-1 action. Skill 2 charges HIGHLIGHT energy at the end of each turn for 2 turns.\n\nHIGHLIGHT itself deals no separate damage, so using it before Ayaka·Summer's turn is fine. If HL energy is slightly short during the rotation, use a Revelation set that charges 25% energy at battle start.\n\n---\n\n※ Note: HIGHLIGHT energy increases by +21 when attacking an enemy weakness each turn, and by +17 otherwise. This charge triggers only once for actions that end the turn.\n",
+   "skills": {
+    "skill1": {
+     "name": "Celestial Concerto",
+     "desc": "Deal Wind damage to all foes equal to 330.9%/364.8%/351.2%/385.1% of Attack.\nThen, open [Summer Starscape], permanently increase Ayaka's damage by 39.0%/43.0%/41.4%/45.4%, and restore 100% HIGHLIGHT Energy.\nAfter opening [Summer Starscape], Ayaka cannot use this skill.\n[Summer Starscape]: Before the end of Ayaka's turn, deal Wind damage to all foes equal to 41.4%/45.6%/43.9%/48.2% of Attack. This damage is counted as a Resonance.",
+     "type": "",
+     "sp": 22
+    },
+    "skill2": {
+     "name": "Unfinished Song",
+     "desc": "Deal Wind damage to all foes equal to 173.7%/191.5%/184.4%/202.2% of Attack.\nAyaka gains [Improvised Song] for 2 turns.\n[Improvised Song]: At the end of Ayaka's turn, restore 32% bonus HIGHLIGHT Energy.\nAfter using [Unfinished Song] for the first time, immediately activate [Improvised Song]'s HIGHLIGHT Energy recovery effect.",
+     "type": "",
+     "sp": 22
+    },
+    "skill3": {
+     "name": "Windward Melody",
+     "desc": "Deal Wind damage to all foes equal to 105.1%/115.9%/111.6%/122.3% of Attack (2 hits).\nIf [Summer Starscape] is open, spend all [Star Wish] stacks, and for each stack spent, activate 1 [Summer Starscape].\nIf Ayaka spent 3 [Star Wish] stacks, increase [Summer Starscape]'s Skill Damage by 100%.",
+     "type": "",
+     "sp": 26
+    },
+    "skill_highlight": {
+     "name": "HIGHLIGHT",
+     "desc": "Gain 1 [Star Wish] stack. Then increase [Summer Starscape]'s critical damage by 24.4%/26.9%/25.9%/28.4% for 1 turn.\nAfter spending 100% HIGHLIGHT Energy, each subsequent 50% HIGHLIGHT Energy spent will grant 1 bonus [Star Wish] stack. Then further increase [Summer Starscape]'s critical damage by 12.2%/13.4%/13.0%/14.2%.\nThe critical damage buff from repeated HIGHLIGHT activation does not stack.",
+     "type": "",
+     "sp": null
+    }
+   },
+   "rotations": [
+    {
+     "label": "A 0",
+     "steps": [
+      [
+       "1"
+      ],
+      [
+       "HL(2)",
+       "3"
+      ],
+      [
+       "2"
+      ],
+      [
+       "HL(2)",
+       "3"
+      ],
+      [
+       "2"
+      ],
+      [
+       "HL(2)",
+       "3"
+      ]
+     ]
+    },
+    {
+     "label": "A 2",
+     "steps": [
+      [
+       "1"
+      ],
+      [
+       "HL(2)",
+       "3"
+      ],
+      [
+       "2"
+      ],
+      [
+       "HL(3)",
+       "3"
+      ],
+      [
+       "2"
+      ],
+      [
+       "HL(3)",
+       "3"
+      ]
+     ]
+    },
+    {
+     "label": "A 6",
+     "steps": [
+      [
+       "1"
+      ],
+      [
+       "HL(3)",
+       "3"
+      ],
+      [
+       "HL(3)",
+       "3"
+      ],
+      [
+       "HL(3)",
+       "3"
+      ],
+      [
+       "HL(3)",
+       "3"
+      ],
+      [
+       "HL(3)",
+       "3"
+      ]
+     ]
+    }
+   ],
+   "rotationNotes": [
+    "· HL(n) means one enhanced HIGHLIGHT that spends n × 100% HIGHLIGHT Energy at once; it does not mean activating HL n times.",
+    "· The HL enhancement value may vary depending on Revelations, skills, enemy weakness hits, and other effects that affect the HL gauge.",
+    "· Since HL energy has a cap, it is recommended to use HL before Ayaka·Summer's turn once it reaches the maximum."
+   ],
+   "parties": [
+    {
+     "members": [
+      "아야카·여름",
+      "모르가나·댄싱 스타",
+      "리코·매화",
+      "미쿠"
+     ],
+     "comment": ""
+    },
+    {
+     "members": [
+      "아야카·여름",
+      "모르가나·댄싱 스타",
+      "렌·댄싱 스타",
+      "미쿠"
+     ],
+     "comment": ""
+    },
+    {
+     "members": [
+      "아야카·여름",
+      "모르가나·댄싱 스타",
+      "리코·매화",
+      "후카",
+      "아야카"
+     ],
+     "comment": ""
+    }
+   ],
+   "friends": [
+    {
+     "id": "모르가나·댄싱 스타",
+     "comment": "Greatly reduces all foes' total DEF while also providing a Wind damage bonus and activating Attribute Mindscape's synergy effect."
+    },
+    {
+     "id": "리코·매화",
+     "comment": "Can provide CRIT Mult and ATK, while her Attribute Mindscape skill offers substantial Wind damage amplification."
+    },
+    {
+     "id": "아야카",
+     "comment": "She can now be fielded alongside her alternate version. When the HL gauge is charged to 250%, Skill 3 triggers the corresponding effect for that gauge level, making it highly efficient."
+    }
+   ],
+   "skillPriority": "1>4>3>2",
+   "weapons": [
+    {
+     "key": "weapon5-1",
+     "rarity": 5,
+     "name": "Ocean Echoes",
+     "effect": "Azure Love Song",
+     "desc": "Increase critical rate by 18.1%/18.1%/23.5%/23.5%/28.9%/28.9%/34.3%.\nAfter opening [Summer Starscape], permanently increase user's critical damage by 32.8%/42.8%/42.8%/52.8%/52.8%/62.8%/62.8%.\nAfter user uses a HIGHLIGHT, increase Resonance Damage Amplification by 12.0%/15.6%/15.6%/19.2%/19.2%/22.8%/22.8% for 2 turns."
+    },
+    {
+     "key": "weapon4-1",
+     "rarity": 4,
+     "name": "Tidal Chant",
+     "effect": "Tidal Echo",
+     "desc": "Increase Attack by 12.0%/12.0%/16.0%/16.0%/20.0%/20.0%/24.0%.\nFor each [Star Wish] stack gained, increase user's damage by 5.8%/7.7%/7.7%/9.6%/9.6%/11.5%/11.5% for 1 turn. Stacks up to 3 times."
+    }
+   ],
+   "tier": {
+    "label": "T0",
+    "rank": 0,
+    "awareness": null,
+    "list": "kr"
+   },
+   "tierKr": {
+    "label": "T0",
+    "rank": 0,
+    "awareness": null,
+    "list": "kr"
+   },
+   "eta": "2027-04-01",
+   "etaConfirmed": false,
+   "added": null,
+   "card": "cards/5c25be35bfe5.webp"
+  },
+  {
+   "id": "이치고·여름",
+   "name": "Ichigo Shikano · Summer",
+   "codename": "BERRY·Summer",
+   "persona": "Thelxiepeia",
+   "rarity": 5,
+   "limited": true,
+   "elements": [
+    "Psychokinesis"
+   ],
+   "role": "Medic",
+   "color": "#5b4ed4",
+   "navigator": false,
+   "order": 52,
+   "speed": 100,
+   "roleDesc": "",
+   "tags": "",
+   "tagsKr": "치료, 크리티컬 확률",
+   "review": "\nIchigo Shikano·Summer is a healer and sub-DPS who boards all allies onto the [Miracle Ichi-Boat] at the start of battle, creating a shared-life structure.\n\n**All allies' current and Max HP are pooled into the [Miracle Ichi-Boat], their HP is set to 1, and the boat takes all damage and healing received.**\n\nWhen a Psy ally is in the party, use Skill 1; when a [Summer] ally is in the party, use Skill 2 to gain [Illusion Seal]/[Ocean's Seal], respectively. The two Seals have the same effect.\n\nSkill 3 provides AoE healing and Crit Rate, and consumes a Seal to greatly increase the Crit DMG of Psy/[Summer] allies. It also designates the main target as the [Helmsman].\n\nAt the end of the [Helmsman]'s turn, [Ram: Miracle Ichi-Boat] activates. This additional attack uses the [Miracle Ichi-Boat]'s Max HP and the [Helmsman]'s ATK. **Its damage attribute follows the [Helmsman]'s Persona affinity, and it is calculated with the [Helmsman]'s Pierce, DMG Bonus, DMG Amp, and Crit stats.**\n\n[Ram: Miracle Ichi-Boat] counts as Ichigo Shikano·Summer's Persona skill, so effects that trigger when allies use Persona skills also activate. (E.g., Mitsuru's additional attack.)\n\nFrom Awareness 6 onward, the [Helmsman] designation is not removed, allowing [Ram: Miracle Ichi-Boat], which was previously used once every 2 turns, to activate every turn.\n        ",
+   "skills": {
+    "skill1": {
+     "name": "Romantic Pearl",
+     "desc": "Deal Psy damage to random foes equal to 46.2%/50.9%/49.0%/53.7% of Ichigo max HP (5 hits). From the second hit, prioritize new targets and change damage to 25% for hits on the same target. Increase all allies' damage by 13.7%/15.1%/14.5%/15.9% (based on Ichigo's max HP, up to 54.7%/60.3%/58.0%/63.6% bonus damage at 17080/18830/18130/19880 max HP). Lasts for 2 turns. If another Psy character is present, grant Ichigo [Illusion Seal].",
+     "type": "AoE",
+     "sp": 22
+    },
+    "skill2": {
+     "name": "Astral Anchor",
+     "desc": "Deal Psy damage to all foes equal to 46.2%/50.9%/49.0%/53.7% of Ichigo's max HP. Increase all allies' damage by 13.7%/15.1%/14.5%/15.9% (based on Ichigo's max HP, up to 54.7%/60.3%/58.0%/63.6% bonus damage at 17080/18830/18130/19880 max HP). Lasts for 2 turns. If another [Summer] character is present, grant Ichigo [Ocean's Seal].",
+     "type": "AoE",
+     "sp": 22
+    },
+    "skill3": {
+     "name": "Heart's Desire",
+     "desc": "Cooldown Time: 1 turn.\nRestore HP to all allies equal to 19.5%/21.5%/20.7%/22.7% of Ichigo's max HP + 1250/1648/1537/1955. Increase all allies' critical rate by 14.6%/16.1%/15.5%/17.0% for 2 turns. If Ichigo has [Illusion Seal]/[Ocean's Seal], spend the corresponding Seal to increase all Psy/[Summer] characters' critical damage by 19.5%/21.5%/20.7%/22.7% (based on Ichigo's max HP, up to 78.1%/86.1%/82.9%/90.9% bonus critical damage at 17080/18830/18130/19880 max HP). Then select the skill main target as the [Helmsman]. At the end of the [Helmsman]'s turn, they will use [Ram: Miracle Ichi-Boat], then the [Helmsman] will step down.\n[Ram: Miracle Ichi-Boat]: Deal damage to all foes equal to 48.3%/53.3%/51.3%/56.2% of the [Miracle Ichi-Boat]'s max HP + 173.7%/191.5%/184.4%/202.2% of the [Helmsman]'s Attack. The attribute is identical to the [Helmsman]'s Persona. If Ichigo spends any [Seal] when using [Heart's Desire], increase the [Helmsman]'s Attack multiplier for this damage to 347.4%/382.9%/368.7%/404.3%. This damage counts as a Persona skill and is calculated using the [Helmsman]'s damage, Damage Amplification, critical rate, and critical damage. Increase damage by 25% for each foe that decreases from 5.",
+     "type": "Heal",
+     "sp": 25
+    },
+    "skill_highlight": {
+     "name": "HIGHLIGHT",
+     "desc": "Restore HP to all allies equal to 20.3%/22.4%/21.5%/23.6% of Ichigo's max HP + 1300/1703/1598/2022. Increase their damage and critical damage 19.5%/21.5%/20.7%/22.7% for 3 turns.",
+     "type": "Heal",
+     "sp": 0
+    }
+   },
+   "rotations": [
+    {
+     "label": "A0(염동)",
+     "steps": [
+      [
+       "1"
+      ],
+      [
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "3"
+      ]
+     ]
+    },
+    {
+     "label": "A0(여름)",
+     "steps": [
+      [
+       "2"
+      ],
+      [
+       "3"
+      ],
+      [
+       "2"
+      ],
+      [
+       "3"
+      ],
+      [
+       "2"
+      ],
+      [
+       "3"
+      ]
+     ]
+    }
+   ],
+   "rotationNotes": [],
+   "parties": [
+    {
+     "members": [
+      "이치고·여름",
+      "아야카·여름",
+      "모르가나·댄싱 스타",
+      "미쿠"
+     ],
+     "comment": ""
+    },
+    {
+     "members": [
+      "이치고·여름",
+      "나루미",
+      "미츠루",
+      "미쿠"
+     ],
+     "comment": ""
+    }
+   ],
+   "friends": [
+    {
+     "id": "나루미",
+     "comment": "As a Psy ally, activates [Illusion Seal] and can be designated as the [Helmsman] to make use of the additional attack."
+    },
+    {
+     "id": "하루",
+     "comment": "As a Psy ally, activates [Illusion Seal] and can be designated as the [Helmsman] to make use of the additional attack."
+    },
+    {
+     "id": "아야카·여름",
+     "comment": "As a [Summer] ally, activates [Ocean's Seal] and can be designated as the [Helmsman] to make use of the additional attack."
+    },
+    {
+     "id": "미츠루",
+     "comment": "[Ram: Miracle Ichi-Boat] counts as Ichigo Shikano·Summer's Persona skill, triggering Mitsuru's additional attack once more."
+    }
+   ],
+   "skillPriority": "3>1>2>4",
+   "weapons": [
+    {
+     "key": "weapon5-1",
+     "rarity": 5,
+     "name": "Lovey-Dovey Voyager",
+     "effect": "Aqua Vow",
+     "desc": "Increase max HP by 30.0%/30.0%/39.0%/39.0%/48.0%/48.0%/57.0%. When user gains any [Seal], increase all allies' critical damage by 18.1%/23.5%/23.5%/28.9%/28.9%/34.3%/34.3% for 2 turns. Increase the [Helmsman]'s Attack by 22.6%/29.4%/29.4%/36.2%/36.2%/43.0%/43.0%."
+    },
+    {
+     "key": "weapon4-1",
+     "rarity": 4,
+     "name": "Chain of Calling",
+     "effect": "Soul Drain",
+     "desc": "Increase healing effect by 8.7%/8.7%/11.3%/11.3%/13.9%/13.9%/16.5%. When user receives healing, increase damage by 17.6%/23.2%/23.2%/28.8%/28.8%/34.4%/34.4% for 1 turn."
+    }
+   ],
+   "tier": {
+    "label": "T0",
+    "rank": 0,
+    "awareness": null,
+    "list": "kr"
+   },
+   "tierKr": {
+    "label": "T0",
+    "rank": 0,
+    "awareness": null,
+    "list": "kr"
+   },
+   "eta": "2027-04-15",
+   "etaConfirmed": false,
+   "added": null,
+   "card": "cards/015d4992e0fd.webp"
   }
  ],
  "banners": [
   {
    "kind": "unit",
-   "unit": "쇼키·암야",
-   "name": "Tenebre Shoki",
-   "title": "To Thine Own Self Be True",
-   "start": "2026-11-12 11:30:00",
-   "end": "2026-12-10 10:59:59",
-   "rerun": false
+   "unit": "아야카",
+   "name": "Ayaka Sakai",
+   "title": "Dazzling Encore",
+   "start": "2026-12-10 11:30:00",
+   "end": "2026-12-24 06:59:59",
+   "rerun": true
   },
   {
-   "kind": "unit",
-   "unit": "슌·프론티어",
-   "name": "Gunslinger Shun",
-   "title": "Locked 'n' Loaded",
-   "start": "2026-11-12 11:30:00",
-   "end": "2026-12-10 10:59:59",
-   "rerun": false
-  },
-  {
-   "kind": "unit",
-   "unit": "준페이",
-   "name": "Junpei Iori",
-   "title": "Bring the Heat",
-   "start": "2026-11-26 11:30:00",
-   "end": "2026-12-10 10:59:59",
-   "rerun": false
-  },
-  {
-   "kind": "unit",
-   "unit": "J&C",
-   "name": "Justine & Caroline",
-   "title": "Road to Rehabilitation",
-   "start": "2026-11-26 11:30:00",
-   "end": "2026-12-10 10:59:59",
+   "kind": "weapon",
+   "unit": "아야카",
+   "name": "Superstar",
+   "title": "Silent Pistol",
+   "start": "2026-12-10 11:30:00",
+   "end": "2026-12-24 06:59:59",
    "rerun": true
   },
   {
    "kind": "unit",
-   "unit": "토모코·여름",
-   "name": "Seaside Tomoko",
-   "title": "Summer Breeze",
-   "start": "2026-11-26 11:30:00",
-   "end": "2026-12-10 10:59:59",
-   "rerun": true
-  },
-  {
-   "kind": "unit",
-   "unit": "유스케",
-   "name": "Yusuke Kitagawa",
-   "title": "Art of the Fox",
-   "start": "2026-11-26 11:30:00",
-   "end": "2026-12-10 10:59:59",
-   "rerun": true
-  },
-  {
-   "kind": "weapon",
-   "unit": "쇼키·암야",
-   "name": "Spada della Vita",
-   "title": "Silent Pistol",
-   "start": "2026-11-12 11:30:00",
-   "end": "2026-12-10 10:59:59",
+   "unit": "모토하·청광",
+   "name": "Shieldmaiden Motoha",
+   "title": "Galvanizing Light",
+   "start": "2026-12-10 11:30:00",
+   "end": "2027-01-07 10:59:59",
    "rerun": false
   },
   {
    "kind": "weapon",
-   "unit": "슌·프론티어",
-   "name": "Frontier Justice",
+   "unit": "모토하·청광",
+   "name": "Sol's Radiance",
    "title": "Silent Pistol",
-   "start": "2026-11-12 11:30:00",
-   "end": "2026-12-10 10:59:59",
+   "start": "2026-12-10 11:30:00",
+   "end": "2027-01-07 10:59:59",
    "rerun": false
-  },
-  {
-   "kind": "weapon",
-   "unit": "준페이",
-   "name": "Balmung",
-   "title": "Silent Pistol",
-   "start": "2026-11-26 11:30:00",
-   "end": "2026-12-10 10:59:59",
-   "rerun": false
-  },
-  {
-   "kind": "weapon",
-   "unit": "J&C",
-   "name": "Warden's Judgement",
-   "title": "Silent Pistol",
-   "start": "2026-11-26 11:30:00",
-   "end": "2026-12-10 10:59:59",
-   "rerun": true
-  },
-  {
-   "kind": "weapon",
-   "unit": "토모코·여름",
-   "name": "Bubble Babies",
-   "title": "Silent Pistol",
-   "start": "2026-11-26 11:30:00",
-   "end": "2026-12-10 10:59:59",
-   "rerun": true
-  },
-  {
-   "kind": "weapon",
-   "unit": "유스케",
-   "name": "Shadowkiller",
-   "title": "Silent Pistol",
-   "start": "2026-11-26 11:30:00",
-   "end": "2026-12-10 10:59:59",
-   "rerun": true
   },
   {
    "kind": "unit",

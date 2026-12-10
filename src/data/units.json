@@ -1,6 +1,6 @@
 {
  "source": "lufel.net",
- "scraped": "2026-12-05T13:28:50.244Z",
+ "scraped": "2026-12-10T19:53:01.805Z",
  "units": [
   {
    "id": "YUI·스텔라",
@@ -183,8 +183,8 @@
     }
    ],
    "tier": {
-    "label": "T0",
-    "rank": 0,
+    "label": "T0.5",
+    "rank": 1,
     "awareness": null,
     "list": "global"
    },
@@ -794,8 +794,8 @@
     }
    ],
    "tier": {
-    "label": "T2",
-    "rank": 3,
+    "label": "T3",
+    "rank": 4,
     "awareness": null,
     "list": "global"
    },
@@ -2182,6 +2182,413 @@
    "card": "cards/de665870d2b5.webp"
   },
   {
+   "id": "모토하·청광",
+   "name": "Shieldmaiden Motoha",
+   "codename": "CLOSER·Radiance",
+   "persona": "Awilda",
+   "rarity": 5,
+   "limited": true,
+   "elements": [
+    "Electric"
+   ],
+   "role": "Assassin",
+   "color": "#f6e27a",
+   "navigator": false,
+   "order": 41,
+   "speed": 96,
+   "roleDesc": "",
+   "tags": "",
+   "tagsKr": "HIGHLIGHT, 실드, 관통",
+   "review": "Released for the P5X 2nd anniversary, this awakened version of Motoha is an extremely strong unit. **Although she is an Elec single-target dealer, she has a unique structure that targets 2 enemies at once.**\n\nShe is a HIGHLIGHT-centered dealer, but unlike most characters, she does not consume HIGHLIGHT gauge and does not have a separate cooldown. (Her HIGHLIGHT even has its own actual skill name.)\n\nTo trigger HIGHLIGHT, she needs a combined total of 3 stacks of [Light]/[Shadow], and she can hold up to 6 stacks, allowing two consecutive activations.\n\nOnly [Light] directly affects her damage, so building as many [Light] stacks as possible is the main goal. These stacks are gained at turn start and when using Skill 1.\n\nAt Awareness 1 or higher, Skill 3 also grants 1 stack, so her cycle changes.\n\n**Skill 2 only triggers the damage portion of Skill 1 and does not apply the debuff from Skill 1, so it is generally not used unless you specifically need the Taunt.**\n\n<br>\n\nBecause HIGHLIGHT contributes such a large share of her total damage, Ayaka is effectively treated as a mandatory teammate.\n\nThe simultaneously released 4★ thief Aran also applies debuffs while naturally targeting 2 enemies, which is why he is rated highly as a teammate despite being a 4★ unit.\n\nSince Manaka's turn revert does not restore these stacks, testing shifted toward using her with Fuuka. Although Motoha seems designed around a 2-turn base cycle, considering that Fuuka A0 can only swap twice, the more recommended pattern is to save HIGHLIGHT for turns 3 and 6.",
+   "skills": {
+    "skill1": {
+     "name": "Thunderstruck",
+     "desc": "Deal Electric damage to all foes equal to 282.8%/311.8%/300.2%/329.2% of Attack (this damage is distributed equally among all foes), and inflict Shock and Flashbind on targets for 2 turns.\nGain Light.\nFlashbind: Increase damage taken by 39.0%/43.0%/41.4%/45.4%.",
+     "type": "AoE",
+     "sp": 20
+    },
+    "skill2": {
+     "name": "Unsetting Sun",
+     "desc": "Grant 1 Down Point to all allies.\nUntil the start of Shieldmaiden Motoha's next turn, grant a shield to all allies equal to 1873/2065/1989/2181, inflict Taunt on all foes, and increase Shieldmaiden Motoha's damage reduction by 46.8%/51.6%/49.7%/54.5%.\nAt the start of Shieldmaiden Motoha's next turn, automatically activate the damage effect of Thunderstruck on all foes, and for each skill damage taken from foes (between inflicting Taunt and until this skill is activated), increase the skill damage of Thunderstruck by 5%.\nGain Shadow.",
+     "type": "Buff",
+     "sp": 22
+    },
+    "skill3": {
+     "name": "Electrified Skies",
+     "desc": "Immediately enter the Go-Getter state for 2 turns.\nDeal Electric damage to 2 foes (the same foe can be selected twice) equal to 162.9%/179.6%/172.9%/189.6% of Attack. If the target is in the Flashbind state, this skill deals 120% of its original damage.\nGo-Getter: When activating a Highlight, increase skill multiplier by 55.8%/61.5%/59.3%/65.0%.",
+     "type": "Single target",
+     "sp": 24
+    },
+    "skill_highlight": {
+     "name": "Twilight Radiance",
+     "desc": "Pierce the Dark can be used when Shieldmaiden Motoha has gained 3 or more Light or Shadow stacks, targets 2 foes (the same foe can be selected twice), and activates Spear of Light on the first target and Spear of Shadow against the second.\nSpear of Light: Deal Electric damage equal to 223.3%/246.2%/237.0%/259.9% of Attack.\nSpear of Shadow: Deal fixed damage equal to 100% of the damage dealt by Spear of Light, and reduce the target's Down Points by 1, ignoring affinities.\nWhen Spear of Light and Spear of Shadow hit different foes, they deal 115% of the original damage. When they hit the same foe, increase critical damage by 30%.\nWhen activating Pierce the Dark, spend 3 Light or Shadow stacks (prioritizing Light stacks), and for each Light stack spent, increase Attack by 29.3%/32.3%/31.1%/34.1% when Spear of Light is activated. For each Shadow stack spent, grant all allies a shield equal to 585/645/621/681 for 2 turns.",
+     "type": "Single target",
+     "sp": null
+    }
+   },
+   "rotations": [
+    {
+     "label": "A 0(3T)",
+     "steps": [
+      [
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "HL",
+       "1"
+      ],
+      [
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "HL×2",
+       "3"
+      ]
+     ]
+    },
+    {
+     "label": "A 0",
+     "steps": [
+      [
+       "1"
+      ],
+      [
+       "HL",
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "HL×2",
+       "3"
+      ]
+     ]
+    },
+    {
+     "label": "A 1(3T)",
+     "steps": [
+      [
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "HL×2",
+       "3"
+      ],
+      [
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "HL×2",
+       "3"
+      ]
+     ]
+    },
+    {
+     "label": "A 1",
+     "steps": [
+      [
+       "1"
+      ],
+      [
+       "HL",
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "HL",
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "HL×2",
+       "3"
+      ]
+     ]
+    },
+    {
+     "label": "A 6",
+     "steps": [
+      [
+       "1"
+      ],
+      [
+       "HL",
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "HL",
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "HL×5",
+       "3"
+      ]
+     ]
+    }
+   ],
+   "rotationNotes": [],
+   "parties": [
+    {
+     "members": [
+      "모토하·청광",
+      "아야카",
+      "J&C",
+      "후카",
+      "코로마루"
+     ],
+     "comment": ""
+    },
+    {
+     "members": [
+      "모토하·청광",
+      "아야카",
+      "아란",
+      "후카",
+      "코로마루"
+     ],
+     "comment": ""
+    },
+    {
+     "members": [
+      "모토하·청광",
+      "아야카",
+      "카타야마",
+      "후카",
+      "코로마루"
+     ],
+     "comment": ""
+    },
+    {
+     "members": [
+      "모토하·청광",
+      "아야카",
+      "미나미·여름",
+      "후카",
+      "코로마루"
+     ],
+     "comment": ""
+    },
+    {
+     "members": [
+      "모토하·청광",
+      "J&C",
+      "렌·댄싱 스타",
+      "후카",
+      "아야카"
+     ],
+     "comment": ""
+    }
+   ],
+   "friends": [
+    {
+     "id": "아야카",
+     "comment": "Shieldmaiden Motoha's damage is heavily centered around HIGHLIGHT, making Ayaka a core party member. Using Skill 3 does not remove her stacks even when HIGHLIGHT is used, and she also has a passive that greatly amplifies Motoha's damage."
+    },
+    {
+     "id": "아란",
+     "comment": "She can conduct and amplify damage between two enemies, so despite being a 4-star unit, she shows extremely high efficiency with Motoha."
+    },
+    {
+     "id": "J&C",
+     "comment": "[Strategist] J&C greatly increases overall damage through skill amplification."
+    },
+    {
+     "id": "미나미·여름",
+     "comment": "Increases Motoha's overall damage through a HIGHLIGHT damage amplification potion."
+    },
+    {
+     "id": "카타야마",
+     "comment": "Can raise Shieldmaiden Motoha's overall damage through AoE DEF reduction and Down-related support."
+    },
+    {
+     "id": "후카",
+     "comment": "Allows Koromaru to be brought in as the swap character."
+    },
+    {
+     "id": "코로마루",
+     "comment": "Through [Attribute Downgrade], he strengthens the enemy's Electric weakness and reduces Defense."
+    }
+   ],
+   "skillPriority": "4>3>1>2",
+   "weapons": [
+    {
+     "key": "weapon5-1",
+     "rarity": 5,
+     "name": "Sol's Radiance",
+     "effect": "Sunset Glow",
+     "desc": "Increase critical rate by 18.1%/18.1%/23.5%/23.5%/28.9%/28.9%/34.3%.\nWhen activating a Highlight, increase critical damage by 32.8%/42.8%/42.8%/52.8%/52.8%/62.8%/62.8%.\nFor each Light or Shadow stack gained in total, increase Highlight Damage Amplification by 2.0%/2.6%/2.6%/3.2%/3.2%/3.8%/3.8%. Stacks up to 6 times. Permanent."
+    },
+    {
+     "key": "weapon4-1",
+     "rarity": 4,
+     "name": "Dusken Storm",
+     "effect": "Noon Brilliance",
+     "desc": "Increase Attack by 12.0%/12.0%/16.0%/16.0%/20.0%/20.0%/24.0%. When spending Light stacks, increase Shieldmaiden Motoha's Attack by 7.3%/9.6%/9.6%/11.9%/11.9%/14.2%/14.2%, and when spending Shadow stacks, increase Shieldmaiden Motoha's Defense by 7.3%/9.6%/9.6%/11.9%/11.9%/14.2%/14.2%. Each effect stacks up to 3 times. Permanent."
+    }
+   ],
+   "tier": {
+    "label": "T0",
+    "rank": 0,
+    "awareness": null,
+    "list": "global"
+   },
+   "tierKr": {
+    "label": "T0.5",
+    "rank": 1,
+    "awareness": null,
+    "list": "kr"
+   },
+   "released": "2026-12-10",
+   "added": "2026-12-10",
+   "card": "cards/d31b05b683c3.webp"
+  },
+  {
+   "id": "아란",
+   "name": "Aran Hirano",
+   "codename": "ANRI",
+   "persona": "Gentileschi",
+   "rarity": 4,
+   "limited": false,
+   "elements": [
+    "Curse"
+   ],
+   "role": "Saboteur",
+   "color": "#994fd6",
+   "navigator": false,
+   "order": 41,
+   "speed": 105,
+   "roleDesc": "",
+   "tags": "",
+   "tagsKr": "대미지 전이, 반사, 방어력 감소",
+   "review": "A 4★ Curse debuffer who assigns [Judgment] to 2 enemies and then spreads [Mortal Sin] and related debuffs through those marked targets.\n\nSkill 3 can be used once per turn without consuming a turn, making it very reliable to maintain a 2-target debuff setup throughout battle.\n\nSkill 1 stacks [Mortal Sin] on enemies marked with [Judgment] and copies it to other enemies carrying [Judgment], while Skill 2 functions as a unique defensive tool that turns the party's affinity into Repel.\n\nAs a result, she plays more like a hybrid support who simultaneously provides **Defense Down, increased HIGHLIGHT damage taken, Attack buffs, and reflect-based utility**.\n\nShe also pairs especially well with Shieldmaiden Motoha, who naturally targets 2 enemies and can make strong use of [Judgment] propagation.",
+   "skills": {
+    "skill1": {
+     "name": "Cursed Grimoire",
+     "desc": "Deal Curse damage to 1 foe equal to 153.7%/169.5%/160.0%/175.8%.\nIf the target is in the Judgment state, inflict 2 Mortal Sin stacks, and also replicate all Mortal Sin stacks and inflict them on other foes in the Judgment state.\nWhen the target is in the Mortal Sin state, increase this attack's skill damage by 20%.\nMortal Sin: Decrease Defense by 3.9%/4.3%/4.1%/4.5%. Decrease Defense more based on Aran's ailment accuracy (counts up to 161.0%/177.5%/167.6%/184.1% of ailment accuracy, up to a maximum of 11.7%/12.9%/12.2%/13.4%). Lasts 2 turns. Stacks up to 4 times.",
+     "type": "Single target",
+     "sp": 22
+    },
+    "skill2": {
+     "name": "Dark Mirror",
+     "desc": "Change all allies' affinities to Repel, and increase ratio of Repel damage from 20% to 100%. Also, increase Repel damage ratio more based on Aran's ailment accuracy (counts up to 161.0%/177.5%/167.6%/184.1% of ailment accuracy, up to a maximum of 97.6%/107.6%/101.6%/111.6%). Lasts for 2 turns.\nThis effect is lost on Aran's next action, or after skill damage is repelled once.\nWhen damage is repelled, if the target is in the Judgment state, inflict 2 Mortal Sin stacks.\nThis repel effect cannot repel certain special damage. Also, it cannot negate some debuffs inflicted by damage taken.",
+     "type": "Buff",
+     "sp": 24
+    },
+    "skill3": {
+     "name": "Eye of Judgment",
+     "desc": "Select 2 foes (can be the same foe), and inflict Judgment on both of them.\nWhen reactivated: You can reselect the target of Judgment.\nThis skill does not cost an action, but it can only be used once per turn (this skill is not treated as a normal skill).\nIncrease Judgment's damage replication effect by 19.5%/21.5%/20.3%/22.3%. Increase damage replication effect more based on Aran's ailment accuracy (up to 161.0%/177.5%/167.6%/184.1% of ailment accuracy, up to 78.1%/86.1%/81.3%/89.3%).",
+     "type": "Debuff",
+     "sp": 0
+    }
+   },
+   "rotations": [
+    {
+     "label": "A 0",
+     "steps": [
+      [
+       "3",
+       "1"
+      ],
+      [
+       "1"
+      ],
+      [
+       "1"
+      ],
+      [
+       "1"
+      ],
+      [
+       "1"
+      ],
+      [
+       "1"
+      ]
+     ]
+    }
+   ],
+   "rotationNotes": [],
+   "parties": [
+    {
+     "members": [
+      "아란",
+      "모토하·청광",
+      "아야카",
+      "후카",
+      "코로마루"
+     ],
+     "comment": ""
+    }
+   ],
+   "friends": [
+    {
+     "id": "모토하·청광",
+     "comment": "Aran can conduct and amplify damage between two enemies, so despite being a 4-star unit, she shows extremely high efficiency with Motoha."
+    }
+   ],
+   "skillPriority": "1>3>4>2",
+   "weapons": [
+    {
+     "key": "weapon5-1",
+     "rarity": 5,
+     "name": "Piercing Truth",
+     "effect": "Life for a Life",
+     "desc": "Increase ailment accuracy by 36.0%/36.0%/47.0%/47.0%/58.0%/58.0%/69.0%.\nIncrease Judgment's damage replication effect by 52.0%/68.0%/68.0%/84.0%/84.0%/100.0%/100.0%.\nIncrease the party's critical damage to foes in the Judgment state by 13.6%/17.7%/17.7%/21.8%/21.8%/25.9%/25.9%."
+    },
+    {
+     "key": "weapon4-1",
+     "rarity": 4,
+     "name": "Faida di Sangue",
+     "effect": "Blood for Blood",
+     "desc": "Increase Attack by 12.0%/12.0%/16.0%/16.0%/20.0%/20.0%/24.0%.\nWhen Aran inflicts Mortal Sin on foes during her action, increase her Curse damage by 17.6%/23.2%/23.2%/28.8%/28.8%/34.4%/34.4% for 2 turns."
+    }
+   ],
+   "tier": {
+    "label": "T2",
+    "rank": 3,
+    "awareness": 6,
+    "list": "global"
+   },
+   "tierKr": {
+    "label": "T2",
+    "rank": 3,
+    "awareness": 6,
+    "list": "kr"
+   },
+   "released": "2026-12-10",
+   "added": "2026-12-10",
+   "card": "cards/f8f20f8c4ca9.webp"
+  },
+  {
    "id": "몽타뉴",
    "name": "Montagne Kotone",
    "codename": "MONT",
@@ -3143,8 +3550,8 @@
     }
    ],
    "tier": {
-    "label": "T1",
-    "rank": 2,
+    "label": "T2",
+    "rank": 3,
     "awareness": null,
     "list": "global"
    },
@@ -4475,8 +4882,8 @@
     }
    ],
    "tier": {
-    "label": "T1",
-    "rank": 2,
+    "label": "T0.5",
+    "rank": 1,
     "awareness": null,
     "list": "global"
    },
@@ -5369,8 +5776,8 @@
     }
    ],
    "tier": {
-    "label": "T0",
-    "rank": 0,
+    "label": "T0.5",
+    "rank": 1,
     "awareness": null,
     "list": "global"
    },
