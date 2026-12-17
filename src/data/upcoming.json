@@ -1,6 +1,6 @@
 {
  "source": "lufel.net",
- "scraped": "2026-12-10T19:53:01.808Z",
+ "scraped": "2026-12-17T11:03:45.860Z",
  "upcoming": [
   {
    "id": "나루미",
@@ -1723,6 +1723,24 @@
    "title": "Silent Pistol",
    "start": "2026-12-10 11:30:00",
    "end": "2026-12-24 06:59:59",
+   "rerun": true
+  },
+  {
+   "kind": "unit",
+   "unit": "이치고",
+   "name": "Ichigo Shikano",
+   "title": "Kyun Kyun Cutie",
+   "start": "2026-12-17 11:30:00",
+   "end": "2026-12-31 10:59:59",
+   "rerun": true
+  },
+  {
+   "kind": "weapon",
+   "unit": "이치고",
+   "name": "My Destiny",
+   "title": "Silent Pistol",
+   "start": "2026-12-17 11:30:00",
+   "end": "2026-12-31 10:59:59",
    "rerun": true
   },
   {
