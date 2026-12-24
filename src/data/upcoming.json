@@ -1,202 +1,7 @@
 {
  "source": "lufel.net",
- "scraped": "2026-12-17T11:03:45.860Z",
+ "scraped": "2026-12-24T11:41:23.320Z",
  "upcoming": [
-  {
-   "id": "나루미",
-   "name": "Narumi Nashimoto",
-   "codename": "PINKY",
-   "persona": "Asterope",
-   "rarity": 5,
-   "limited": true,
-   "elements": [
-    "Psychokinesis"
-   ],
-   "role": "Assassin",
-   "color": "#ffa6a6",
-   "navigator": false,
-   "order": 41,
-   "speed": 95,
-   "roleDesc": "",
-   "tags": "",
-   "tagsKr": "추가 턴",
-   "review": "She is a P5X original character and a **Psy single-target dealer capable of gaining an additional turn** every 2 turns.\n\nThrough **WONDER's support**, which has a 1-turn cooldown, Narumi can **gain an additional turn**. This enables an explosive playstyle where she can unleash all three of her skills in a 1-2-3 sequence within just 2 turns.\n\nTo maximize Skill 3, she needs 10 [Shiny Points] stacks. Her kit is designed so that this is achieved naturally as long as the player follows the correct skill rotation, requiring no extra setup.\n\n<br>\n\nWhile she **performs at full capacity even at Awareness 0**, her efficiency at Awareness 1 (granting WONDER an extra turn) and Awareness 2 (dramatically boosting Skill 3's power) makes her **breakthrough efficiency exceptional**.\n\nSince her HIGHLIGHT gauge and cooldown progress regardless of extra turns, she can **use HIGHLIGHT much more frequently** than other dealers, and her damage multipliers are impressively high.\n\nAt Awareness 6, she gains yet another extra turn, pairing perfectly with ANGE for turn-reset tactics. In a full Awareness 6 party, it's possible to take up to 9 actions in a single turn.\n\nBecause she has no independent multiplier bucket, pairing her with Katayama, who can provide one through Fuka and Down, is highly efficient. As a result, both Elucidator Thieves can be utilized effectively.\n\nFrom Awareness 2, the [Shiny Points] stack cap increases to 16. To reach this, WONDER's extra turn special skill [Attend My Handshake Event ❤︎] must be used before Skill 1.",
-   "skills": {
-    "skill1": {
-     "name": "100% Sugar ❤",
-     "desc": "Deal Psy damage to 1 foe equal to 292.8%/322.8%/310.8%/340.8% of Attack. Gain 3 [Shiny Points] and enter [Idol Business] mode for 2 turns.\n[Idol Business]: Increase critical rate by 14.6%/16.1%/15.5%/17.0% and damage by 29.3%/32.3%/31.1%/34.1%. At the start of turn, gain 1 [Shiny Points].",
-     "type": "Single target",
-     "sp": 21
-    },
-    "skill2": {
-     "name": "Cake BOOM!",
-     "desc": "Deal Psy damage to all foes equal to 404.0%/445.4%/428.8%/470.2% of Attack, distribute this damage between all foes.\nAfter using this skill in [Idol Business] mode: Double Narumi's [Shiny Points].",
-     "type": "AoE",
-     "sp": 23
-    },
-    "skill3": {
-     "name": "LIVE of LOVE ♪",
-     "desc": "Deal Psy damage to 1 foe equal to 349.8%/385.6%/371.3%/407.1% of Attack.\nWhen [Naruru ♪ Naruru ♫] is active: Deal bonus Psy damage equal to 10.1%/11.1%/10.7%/11.7% of Attack for every [Shiny Points] stacks.\nWhen [Shiny Points] stacks reach 10, deal bonus Psy damage equal to 100.5%/110.8%/106.7%/117.0% of Attack. Also gain 50% damage when activating this skill.",
-     "type": "Single target",
-     "sp": 25
-    }
-   },
-   "rotations": [
-    {
-     "label": "A 0",
-     "steps": [
-      [
-       "1"
-      ],
-      [
-       "2",
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "2",
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "2",
-       "3"
-      ]
-     ]
-    },
-    {
-     "label": "A 6",
-     "steps": [
-      [
-       "1"
-      ],
-      [
-       "2",
-       "3",
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "2",
-       "3",
-       "3"
-      ],
-      [
-       "1"
-      ],
-      [
-       "2",
-       "3",
-       "3"
-      ]
-     ]
-    }
-   ],
-   "rotationNotes": [
-    "1 › 2 › 3+3 is also possible, but you need to give up some buffs such as Revelation set effects."
-   ],
-   "parties": [
-    {
-     "members": [
-      "나루미",
-      "J&C",
-      "미츠루",
-      "마나카"
-     ],
-     "comment": ""
-    },
-    {
-     "members": [
-      "나루미",
-      "J&C",
-      "마유미",
-      "마나카"
-     ],
-     "comment": ""
-    },
-    {
-     "members": [
-      "나루미",
-      "J&C",
-      "미츠루",
-      "후카",
-      "카타야마"
-     ],
-     "comment": ""
-    },
-    {
-     "members": [
-      "나루미",
-      "J&C",
-      "마유미",
-      "후카",
-      "카타야마"
-     ],
-     "comment": ""
-    }
-   ],
-   "friends": [
-    {
-     "id": "마나카",
-     "comment": "By rewinding turns, she can activate additional turns again when the stacks have been accumulated."
-    },
-    {
-     "id": "미츠루",
-     "comment": "Mitsuru provides high Defense Reduction and deals additional Damage on every Additional Turn of Narumi."
-    },
-    {
-     "id": "마유미",
-     "comment": "Provides high Pierce Rate and various Buffs. If Mayumi's Awareness is high and Mitsuru's Awareness is low, she can show better performance than Mitsuru."
-    },
-    {
-     "id": "후카",
-     "comment": "Increases the frequency of backup character switch-ins through Additional Turns. If Narumi is Awareness 1 or higher, she can activate Skill 2 twice or more."
-    },
-    {
-     "id": "카타야마",
-     "comment": "Kumi inflicts Down and reduces Defense on enemies. She improves total Damage by enhancing Downed damage, a separate multiplier that Narumi lacks."
-    }
-   ],
-   "skillPriority": "3>1>2>4",
-   "weapons": [
-    {
-     "key": "weapon5-1",
-     "rarity": 5,
-     "name": "Sugar Encore",
-     "effect": "Strawberry Frosting's Kiss",
-     "desc": "Increase critical rate by 18.1%/18.1%/23.5%/23.5%/28.9%/28.9%/34.3%. \nWhen Narumi gains [Naruru ♪ Naruru ♫], increase critical damage by 32.8%/42.8%/42.8%/52.8%/52.8%/62.8%/62.8% for 2 turns.\nIncrease Attack by 42.5%/55.0%/55.0%/67.5%/67.5%/80.0%/80.0% on Extra Action [Spotlight Unleashed]."
-    },
-    {
-     "key": "weapon4-1",
-     "rarity": 4,
-     "name": "Shining Rhythm",
-     "effect": "Lethal Allure",
-     "desc": "Increase Attack by 12.0%/12.0%/16.0%/16.0%/20.0%/20.0%/24.0%. \nWhen Narumi gains [Shiny Points], increase damage by 8.8%/10.2%/10.2%/11.6%/11.6%/13.0%/13.0% for 2 turns. Stacks up to 2 times."
-    }
-   ],
-   "tier": {
-    "label": "T1",
-    "rank": 2,
-    "awareness": null,
-    "list": "kr"
-   },
-   "tierKr": {
-    "label": "T1",
-    "rank": 2,
-    "awareness": null,
-    "list": "kr"
-   },
-   "eta": "2027-01-07",
-   "etaConfirmed": false,
-   "added": null,
-   "card": "cards/e341860573a5.webp"
-  },
   {
    "id": "코로마루",
    "name": "Koromaru",
@@ -405,7 +210,7 @@
     "awareness": null,
     "list": "kr"
    },
-   "eta": "2027-01-21",
+   "eta": "2027-01-07",
    "etaConfirmed": false,
    "added": null,
    "card": "cards/3940e9037920.webp"
@@ -591,10 +396,205 @@
     "awareness": null,
     "list": "kr"
    },
-   "eta": "2027-02-04",
+   "eta": "2027-01-21",
    "etaConfirmed": false,
    "added": null,
    "card": "cards/faec4d495554.webp"
+  },
+  {
+   "id": "나루미",
+   "name": "Narumi Nashimoto",
+   "codename": "PINKY",
+   "persona": "Asterope",
+   "rarity": 5,
+   "limited": true,
+   "elements": [
+    "Psychokinesis"
+   ],
+   "role": "Assassin",
+   "color": "#ffa6a6",
+   "navigator": false,
+   "order": 41,
+   "speed": 95,
+   "roleDesc": "",
+   "tags": "",
+   "tagsKr": "추가 턴",
+   "review": "She is a P5X original character and a **Psy single-target dealer capable of gaining an additional turn** every 2 turns.\n\nThrough **WONDER's support**, which has a 1-turn cooldown, Narumi can **gain an additional turn**. This enables an explosive playstyle where she can unleash all three of her skills in a 1-2-3 sequence within just 2 turns.\n\nTo maximize Skill 3, she needs 10 [Shiny Points] stacks. Her kit is designed so that this is achieved naturally as long as the player follows the correct skill rotation, requiring no extra setup.\n\n<br>\n\nWhile she **performs at full capacity even at Awareness 0**, her efficiency at Awareness 1 (granting WONDER an extra turn) and Awareness 2 (dramatically boosting Skill 3's power) makes her **breakthrough efficiency exceptional**.\n\nSince her HIGHLIGHT gauge and cooldown progress regardless of extra turns, she can **use HIGHLIGHT much more frequently** than other dealers, and her damage multipliers are impressively high.\n\nAt Awareness 6, she gains yet another extra turn, pairing perfectly with ANGE for turn-reset tactics. In a full Awareness 6 party, it's possible to take up to 9 actions in a single turn.\n\nBecause she has no independent multiplier bucket, pairing her with Katayama, who can provide one through Fuka and Down, is highly efficient. As a result, both Elucidator Thieves can be utilized effectively.\n\nFrom Awareness 2, the [Shiny Points] stack cap increases to 16. To reach this, WONDER's extra turn special skill [Attend My Handshake Event ❤︎] must be used before Skill 1.",
+   "skills": {
+    "skill1": {
+     "name": "100% Sugar ❤",
+     "desc": "Deal Psy damage to 1 foe equal to 292.8%/322.8%/310.8%/340.8% of Attack. Gain 3 [Shiny Points] and enter [Idol Business] mode for 2 turns.\n[Idol Business]: Increase critical rate by 14.6%/16.1%/15.5%/17.0% and damage by 29.3%/32.3%/31.1%/34.1%. At the start of turn, gain 1 [Shiny Points].",
+     "type": "Single target",
+     "sp": 21
+    },
+    "skill2": {
+     "name": "Cake BOOM!",
+     "desc": "Deal Psy damage to all foes equal to 404.0%/445.4%/428.8%/470.2% of Attack, distribute this damage between all foes.\nAfter using this skill in [Idol Business] mode: Double Narumi's [Shiny Points].",
+     "type": "AoE",
+     "sp": 23
+    },
+    "skill3": {
+     "name": "LIVE of LOVE ♪",
+     "desc": "Deal Psy damage to 1 foe equal to 349.8%/385.6%/371.3%/407.1% of Attack.\nWhen [Naruru ♪ Naruru ♫] is active: Deal bonus Psy damage equal to 10.1%/11.1%/10.7%/11.7% of Attack for every [Shiny Points] stacks.\nWhen [Shiny Points] stacks reach 10, deal bonus Psy damage equal to 100.5%/110.8%/106.7%/117.0% of Attack. Also gain 50% damage when activating this skill.",
+     "type": "Single target",
+     "sp": 25
+    }
+   },
+   "rotations": [
+    {
+     "label": "A 0",
+     "steps": [
+      [
+       "1"
+      ],
+      [
+       "2",
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "2",
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "2",
+       "3"
+      ]
+     ]
+    },
+    {
+     "label": "A 6",
+     "steps": [
+      [
+       "1"
+      ],
+      [
+       "2",
+       "3",
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "2",
+       "3",
+       "3"
+      ],
+      [
+       "1"
+      ],
+      [
+       "2",
+       "3",
+       "3"
+      ]
+     ]
+    }
+   ],
+   "rotationNotes": [
+    "1 › 2 › 3+3 is also possible, but you need to give up some buffs such as Revelation set effects."
+   ],
+   "parties": [
+    {
+     "members": [
+      "나루미",
+      "J&C",
+      "미츠루",
+      "마나카"
+     ],
+     "comment": ""
+    },
+    {
+     "members": [
+      "나루미",
+      "J&C",
+      "마유미",
+      "마나카"
+     ],
+     "comment": ""
+    },
+    {
+     "members": [
+      "나루미",
+      "J&C",
+      "미츠루",
+      "후카",
+      "카타야마"
+     ],
+     "comment": ""
+    },
+    {
+     "members": [
+      "나루미",
+      "J&C",
+      "마유미",
+      "후카",
+      "카타야마"
+     ],
+     "comment": ""
+    }
+   ],
+   "friends": [
+    {
+     "id": "마나카",
+     "comment": "By rewinding turns, she can activate additional turns again when the stacks have been accumulated."
+    },
+    {
+     "id": "미츠루",
+     "comment": "Mitsuru provides high Defense Reduction and deals additional Damage on every Additional Turn of Narumi."
+    },
+    {
+     "id": "마유미",
+     "comment": "Provides high Pierce Rate and various Buffs. If Mayumi's Awareness is high and Mitsuru's Awareness is low, she can show better performance than Mitsuru."
+    },
+    {
+     "id": "후카",
+     "comment": "Increases the frequency of backup character switch-ins through Additional Turns. If Narumi is Awareness 1 or higher, she can activate Skill 2 twice or more."
+    },
+    {
+     "id": "카타야마",
+     "comment": "Kumi inflicts Down and reduces Defense on enemies. She improves total Damage by enhancing Downed damage, a separate multiplier that Narumi lacks."
+    }
+   ],
+   "skillPriority": "3>1>2>4",
+   "weapons": [
+    {
+     "key": "weapon5-1",
+     "rarity": 5,
+     "name": "Sugar Encore",
+     "effect": "Strawberry Frosting's Kiss",
+     "desc": "Increase critical rate by 18.1%/18.1%/23.5%/23.5%/28.9%/28.9%/34.3%. \nWhen Narumi gains [Naruru ♪ Naruru ♫], increase critical damage by 32.8%/42.8%/42.8%/52.8%/52.8%/62.8%/62.8% for 2 turns.\nIncrease Attack by 42.5%/55.0%/55.0%/67.5%/67.5%/80.0%/80.0% on Extra Action [Spotlight Unleashed]."
+    },
+    {
+     "key": "weapon4-1",
+     "rarity": 4,
+     "name": "Shining Rhythm",
+     "effect": "Lethal Allure",
+     "desc": "Increase Attack by 12.0%/12.0%/16.0%/16.0%/20.0%/20.0%/24.0%. \nWhen Narumi gains [Shiny Points], increase damage by 8.8%/10.2%/10.2%/11.6%/11.6%/13.0%/13.0% for 2 turns. Stacks up to 2 times."
+    }
+   ],
+   "tier": {
+    "label": "T1",
+    "rank": 2,
+    "awareness": null,
+    "list": "kr"
+   },
+   "tierKr": {
+    "label": "T1",
+    "rank": 2,
+    "awareness": null,
+    "list": "kr"
+   },
+   "eta": "2027-02-04",
+   "etaConfirmed": false,
+   "added": null,
+   "card": "cards/e341860573a5.webp"
   },
   {
    "id": "렌·댄싱 스타",
@@ -1709,24 +1709,6 @@
  "banners": [
   {
    "kind": "unit",
-   "unit": "아야카",
-   "name": "Ayaka Sakai",
-   "title": "Dazzling Encore",
-   "start": "2026-12-10 11:30:00",
-   "end": "2026-12-24 06:59:59",
-   "rerun": true
-  },
-  {
-   "kind": "weapon",
-   "unit": "아야카",
-   "name": "Superstar",
-   "title": "Silent Pistol",
-   "start": "2026-12-10 11:30:00",
-   "end": "2026-12-24 06:59:59",
-   "rerun": true
-  },
-  {
-   "kind": "unit",
    "unit": "이치고",
    "name": "Ichigo Shikano",
    "title": "Kyun Kyun Cutie",
@@ -1759,6 +1741,24 @@
    "title": "Silent Pistol",
    "start": "2026-12-10 11:30:00",
    "end": "2027-01-07 10:59:59",
+   "rerun": false
+  },
+  {
+   "kind": "unit",
+   "unit": "엘리자베스",
+   "name": "Elizabeth",
+   "title": "Woman in Blue",
+   "start": "2026-12-24 07:30:00",
+   "end": "2027-02-02 10:59:59",
+   "rerun": false
+  },
+  {
+   "kind": "weapon",
+   "unit": "엘리자베스",
+   "name": "Ultramarine Path",
+   "title": "Silent Pistol",
+   "start": "2026-12-24 07:30:00",
+   "end": "2027-02-02 10:59:59",
    "rerun": false
   },
   {
